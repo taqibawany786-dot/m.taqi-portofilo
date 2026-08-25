@@ -1,0 +1,172 @@
+/* General Reset */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #111; /* Netflix jaisa dark background */
+    color: #fff;
+}
+
+/* Header & Navigation */
+header {
+    background-color: #141414;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px ssolid #222;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #d4af37; /* Gold touch */
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #d4af37;
+}
+
+/* Netflix Style Hero Banner (Badi picture aur text) */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=1200&q=80');
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    color: #d4af37;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #ddd;
+    margin-bottom: 20px;
+    max-width: 600px;
+}
+
+.hero-btn {
+    background-color: #d4af37;
+    color: #111;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.hero-btn:hover {
+    background-color: #fff;
+}
+
+/* Container & Sections */
+.container {
+    width: 85%;
+    margin: 40px auto;
+}
+
+.section-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+    border-left: 4px solid #d4af37;
+    padding-left: 10px;
+}
+
+/* Product Cards */
+.product-box {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    width: 30%;
+    display: inline-block;
+    margin: 1.5%;
+    padding: 15px;
+    box-sizing: border-box;
+    text-align: center;
+    vertical-align: top;
+    border-radius: 6px;
+}
+
+.product-box img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.product-box h3 {
+    margin: 15px 0 5px;
+    font-size: 18px;
+}
+
+.price {
+    color: #d4af37;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.btn {
+    background-color: #d4af37;
+    color: #111;
+    padding: 8px 15px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.btn:hover {
+    background-color: #fff;
+}
+
+/* Neeche Alag Area (Netflix ki tarah info/features section) */
+.info-section {
+    background-color: #161616;
+    padding: 40px 20px;
+    margin-top: 50px;
+    border-top: 2px solid #222;
+}
+
+.info-content {
+    width: 85%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.info-content h2 {
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+.info-content p {
+    color: #aaa;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Footer */
+footer {
+    background-color: #141414;
+    color: #777;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    border-top: 1px solid #222;
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Oud & Essence - Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Oud & Essence</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Contact Form -->
+    <div class="container">
+        <h2>Contact Us</h2>
+        <form onsubmit="submitForm(event)">
+            <p>
+                <label>Name:</label><br>
+                <input type="text" id="name" required style="width: 50%; padding: 8px;">
+            </p>
+            <p>
+                <label>Message:</label><br>
+                <textarea id="msg" required style="width: 50%; height: 100px; padding: 8px;"></textarea>
+            </p>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Oud & Essence</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
